@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="393" viewBox="0 0 380 393" role="img" aria-labelledby="title desc">
 <title id="title">Languages in public projects</title>
-<desc id="desc">C: 33.0%; Python: 20.8%; PowerShell: 19.2%; Java: 17.3%; Kotlin: 4.0%; Other: 5.7%</desc>
+<desc id="desc">C: 33.2%; Python: 21.0%; PowerShell: 19.0%; Java: 17.2%; Kotlin: 4.0%; Other: 5.6%</desc>
 <rect x="0.5" y="0.5" width="379" height="392" rx="12" fill="#0d1117" stroke="#30363d"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
 <text x="24" y="35" fill="#e6edf3" font-size="18" font-weight="600">Languages in public projects</text>
 <text x="24" y="73" fill="#e6edf3" font-size="14" font-weight="400">C</text>
 <rect x="24" y="81" width="332" height="12" rx="4" fill="#21262d"/>
-<rect x="24" y="81" width="109.71" height="12" rx="4" fill="#58a6ff"/>
-<text x="300" y="73" fill="#e6edf3" font-size="14" font-weight="400">33.0%</text>
+<rect x="24" y="81" width="110.34" height="12" rx="4" fill="#58a6ff"/>
+<text x="300" y="73" fill="#e6edf3" font-size="14" font-weight="400">33.2%</text>
 <text x="24" y="117" fill="#e6edf3" font-size="14" font-weight="400">Python</text>
 <rect x="24" y="125" width="332" height="12" rx="4" fill="#21262d"/>
-<rect x="24" y="125" width="69.03" height="12" rx="4" fill="#3fb950"/>
-<text x="300" y="117" fill="#e6edf3" font-size="14" font-weight="400">20.8%</text>
+<rect x="24" y="125" width="69.88" height="12" rx="4" fill="#3fb950"/>
+<text x="300" y="117" fill="#e6edf3" font-size="14" font-weight="400">21.0%</text>
 <text x="24" y="161" fill="#e6edf3" font-size="14" font-weight="400">PowerShell</text>
 <rect x="24" y="169" width="332" height="12" rx="4" fill="#21262d"/>
-<rect x="24" y="169" width="63.70" height="12" rx="4" fill="#d2a8ff"/>
-<text x="300" y="161" fill="#e6edf3" font-size="14" font-weight="400">19.2%</text>
+<rect x="24" y="169" width="63.11" height="12" rx="4" fill="#d2a8ff"/>
+<text x="300" y="161" fill="#e6edf3" font-size="14" font-weight="400">19.0%</text>
 <text x="24" y="205" fill="#e6edf3" font-size="14" font-weight="400">Java</text>
 <rect x="24" y="213" width="332" height="12" rx="4" fill="#21262d"/>
-<rect x="24" y="213" width="57.50" height="12" rx="4" fill="#f0883e"/>
-<text x="300" y="205" fill="#e6edf3" font-size="14" font-weight="400">17.3%</text>
+<rect x="24" y="213" width="56.97" height="12" rx="4" fill="#f0883e"/>
+<text x="300" y="205" fill="#e6edf3" font-size="14" font-weight="400">17.2%</text>
 <text x="24" y="249" fill="#e6edf3" font-size="14" font-weight="400">Kotlin</text>
 <rect x="24" y="257" width="332" height="12" rx="4" fill="#21262d"/>
-<rect x="24" y="257" width="13.28" height="12" rx="4" fill="#f2cc60"/>
+<rect x="24" y="257" width="13.15" height="12" rx="4" fill="#f2cc60"/>
 <text x="300" y="249" fill="#e6edf3" font-size="14" font-weight="400">4.0%</text>
 <text x="24" y="293" fill="#e6edf3" font-size="14" font-weight="400">Other</text>
 <rect x="24" y="301" width="332" height="12" rx="4" fill="#21262d"/>
-<rect x="24" y="301" width="18.78" height="12" rx="4" fill="#ff7b72"/>
-<text x="300" y="293" fill="#e6edf3" font-size="14" font-weight="400">5.7%</text>
+<rect x="24" y="301" width="18.56" height="12" rx="4" fill="#ff7b72"/>
+<text x="300" y="293" fill="#e6edf3" font-size="14" font-weight="400">5.6%</text>
 <text x="24" y="349" fill="#9198a1" font-size="12" font-weight="400">Source bytes; public originals only.</text>
-<text x="24" y="371" fill="#9198a1" font-size="12" font-weight="400">Not a skills ranking · 2027-01-01 UTC</text>
+<text x="24" y="371" fill="#9198a1" font-size="12" font-weight="400">Not a skills ranking · 2027-01-02 UTC</text>
 </g>
 </svg>
